@@ -1,1 +1,2 @@
-FROM registry.cn-hangzhou.aliyuncs.com/library/tomcat:latest
+FROM busybox:latest
+CMD ["echo", "Hello from Docker!"]
