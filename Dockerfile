@@ -1,1 +1,1 @@
-FROM tomcat:latest
+FROM registry.cn-hangzhou.aliyuncs.com/library/tomcat:latest
